@@ -1,0 +1,8 @@
+{
+  "name": "Masarateck Batna - Smart Transit ",
+  "description": "Smart public transit platform for Batna city, Algeria featuring live IoT bus tracking, bottleneck and black spot congestion detection, and AI relief dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
